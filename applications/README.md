@@ -1,6 +1,6 @@
 # Applications — download stats
 
-Updated: `2026-12-08 18:56 UTC` | Total downloads: **12117**
+Updated: `2026-12-08 19:58 UTC` | Total downloads: **12118**
 
 | # | Application | Downloads | Last seen |
 |---|-------------|-----------|-----------|
