@@ -1,6 +1,6 @@
 # Applications — download stats
 
-Updated: `2027-01-02 15:55 UTC` | Total downloads: **13025**
+Updated: `2027-01-02 16:56 UTC` | Total downloads: **13026**
 
 | # | Application | Downloads | Last seen |
 |---|-------------|-----------|-----------|
@@ -53,6 +53,6 @@ Updated: `2027-01-02 15:55 UTC` | Total downloads: **13025**
 | 47 | `VTube.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/VTube.apk.json) | 2027-01-02 |
 | 48 | `WB_clone_arm64-v8a.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/WB_clone_arm64-v8a.apk.json) | 2026-12-30 |
 | 49 | `X-plore.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/X-plore.apk.json) | 2027-01-02 |
-| 50 | `xManager.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/xManager.apk.json) | 2026-12-31 |
+| 50 | `xManager.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/xManager.apk.json) | 2027-01-02 |
 | 51 | `yandex.mail.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/yandex.mail.apk.json) | 2026-12-30 |
 | 52 | `yandex.maps_max_build.apk` | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/maksim-ignatov/tinstaller-repository/main/counts/yandex.maps_max_build.apk.json) | 2026-12-31 |
